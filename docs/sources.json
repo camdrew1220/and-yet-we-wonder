@@ -1,0 +1,182 @@
+{
+  "src/apollo.jpg": {
+    "mirror": "https://github.com/luizmb/Vitral/blob/00cb14510bc4d807e8351c7e792e35202d6a70f3/Wallpapers/Images/earthrise.jpg",
+    "method": "raw",
+    "sha256": "3263385f29f5f511a4b9cb081d9fbf73e4dbf708ca2d99c823247b675e223ae9"
+  },
+  "src/clip-01.mp4": {
+    "mirror": "https://github.com/nodemode-dev/formcut/blob/dbed754b1de09e9dc65041be6f59d91be711bd9d/demo/assets/media/clip-01.js",
+    "method": "base64",
+    "sha256": "d65421119754ee937ba9a48ca8a57085f36af37087991c18d480a2b4c7c86971"
+  },
+  "src/clip-03.mp4": {
+    "mirror": "https://github.com/nodemode-dev/formcut/blob/dbed754b1de09e9dc65041be6f59d91be711bd9d/demo/assets/media/clip-03.js",
+    "method": "base64",
+    "sha256": "84dd2a75e30fffad965eae39bedd86d8d941aa863ded8205f1fe8be28edc1fd1"
+  },
+  "src/clip-04.mp4": {
+    "mirror": "https://github.com/nodemode-dev/formcut/blob/dbed754b1de09e9dc65041be6f59d91be711bd9d/demo/assets/media/clip-04.js",
+    "method": "base64",
+    "sha256": "392b70853504e858db36daa67e935bd7fe3ba3cd5b312f5759fd1ca678599ebf"
+  },
+  "src/sun.mp4": {
+    "mirror": "https://github.com/tedgoddard/sdo/blob/7a0c46695e06dc174a493a8793fb2f23f3730346/sample-0171.mp4",
+    "method": "raw",
+    "sha256": "6d30a8365501eef009687eba6e7927b53e3ed5a909953c8e954a0d5dab5db9d5"
+  },
+  "src/golden-hour-surf.mp4": {
+    "mirror": "https://github.com/nodemode-dev/formportal/blob/46df792daa5ca83f97e01f6c5529f7b3f757c211/demo/assets/media/golden-hour-surf.mp4.js",
+    "method": "base64",
+    "sha256": "09ca0356958ae0daacb82d9a168c7f312667f5666a3fe3e13534434e7103a562"
+  },
+  "src/jelly.mp4": {
+    "mirror": "https://github.com/jeremykenedy/jellyfish-drift-v2/blob/7db59659b4861db2778d61bea69e78a2c58b685e/assets/crossota-1080.mp4",
+    "method": "raw",
+    "sha256": "2dea9f55f54d341b94fcb557641e8e4e8e3c3d1ea52053d01249354eed26d346"
+  },
+  "src/m51.jpg": {
+    "mirror": "https://github.com/benbarsdell/grav-lensing-sim/blob/510d9dbc344daf6f9ec2bb896607a58e7ec58858/images/M51_Whirlpool_Galaxy.jpg",
+    "method": "raw",
+    "sha256": "24457d37161d7cbe8921ea16e4426fa1e7cf819c789cac8f6aa1b96353497403"
+  },
+  "src/nautilus.webp": {
+    "mirror": "https://github.com/ErdemYy/ufuk/blob/74b5fe430e1e50d650f020495639cef96489e293/src/assets/images/nautilus-1280.webp",
+    "method": "raw",
+    "sha256": "2dcbaaf25c2339d5da9fd3d3365dd6878022825308fb6a460cfdb6b077d34758"
+  },
+  "src/crab_clean.jpg": {
+    "mirror": "https://github.com/gnipbao/moodreel/blob/b76990331edf805b7038fa02c09c2de5c1d1158c/packs/evidence-films/telemetry-specimen/demo/assets/crab_clean.jpg",
+    "method": "raw",
+    "sha256": "bee78137fe5645d3052246061dbe579f2d499aa0384869dc713fe8fbe98c595f"
+  },
+  "src/iris_clean.jpg": {
+    "mirror": "https://github.com/gnipbao/moodreel/blob/b76990331edf805b7038fa02c09c2de5c1d1158c/packs/evidence-films/telemetry-specimen/demo/assets/iris_clean.jpg",
+    "method": "raw",
+    "sha256": "a65fa546ae37ae2b7afe2e06993405e9039d6788d0afc1408e331d7547f774d3"
+  },
+  "src/cortex.jpg": {
+    "mirror": "https://github.com/celiasmith/syde556-f24/blob/e443b4ae63a91e98da3a9d0984f60fda704e64cc/lectures/lecture_02/media/Rat_primary_cortical_neuron_culture_deconvolved_z-stack_overlay_(30614937102).jpg",
+    "method": "raw",
+    "sha256": "71abc2c54e8a2fcadbf97c012c135827cdc226bb80e0202207fa0403807e1476"
+  },
+  "src/helix.jpg": {
+    "mirror": "https://github.com/Samsung/TizenTVApps/blob/7150e2f84f3e58d464a42d04020fbd1721976d2e/TVDemoSlideShow/images/helix_nebula.jpg",
+    "method": "raw",
+    "sha256": "46f21ad76964d248353854109d4a82d787f3571f784ead28e6fc28d3907d7069"
+  },
+  "src/00-earthrise.jpg": {
+    "mirror": "https://github.com/sumdahl/omarchy-deep-field-theme/blob/69a372d5b45e1bb57c2716a2bbd6452bd2533d77/backgrounds/00-earthrise.jpg",
+    "method": "raw",
+    "sha256": "89b92389c856333d9fddc34c0bcaf977b684634fdd93a820136409739d74ff38"
+  },
+  "VSCO-2-CE/Strings/Harp/KSHarp_D4_mf.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_D4_mf.wav",
+    "method": "raw",
+    "sha256": "ebfde8aab4411019e37e3426f4dd88d6a52a38c2d0261d7f10ec63d8ff584dc7"
+  },
+  "VSCO-2-CE/Strings/Harp/KSHarp_A4_mf.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_A4_mf.wav",
+    "method": "raw",
+    "sha256": "3665f3975cad4a33f46784aa4f896f4b4319ba2b7831e892d975bc38c9f09f23"
+  },
+  "VSCO-2-CE/Strings/Harp/KSHarp_E5_mf.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_E5_mf.wav",
+    "method": "raw",
+    "sha256": "95dd9ddb0bd15bee7687906e00f25aafcaa43020cc9501f0e8b6cabf0e9a53ec"
+  },
+  "VSCO-2-CE/Strings/Harp/KSHarp_G3_mf.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_G3_mf.wav",
+    "method": "raw",
+    "sha256": "62600eb1b37bc2829ca65351f7ca7e506c9ae472abd5bea0765a8b8fa7df2772"
+  },
+  "VSCO-2-CE/Strings/Cello Section/susvib/susvib_D2_v1_1.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello Section/susvib/susvib_D2_v1_1.wav",
+    "method": "raw",
+    "sha256": "e8640dec9febc6e39fcf06b19d2c95a85d5ff8c38f13c9879e69f551eaf38ab8"
+  },
+  "VSCO-2-CE/Strings/Cello Section/susvib/susvib_A2_v1_1.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello Section/susvib/susvib_A2_v1_1.wav",
+    "method": "raw",
+    "sha256": "c97a003184fdcb153d6b6c0bae8d82a90592a1b04b06bd7caaeda8b9776d5284"
+  },
+  "VSCO-2-CE/Strings/Cello Section/susvib/susvib_C3_v3_1.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello Section/susvib/susvib_C3_v3_1.wav",
+    "method": "raw",
+    "sha256": "51e884d54eea3bf4ba7ee35289a09f15ddb6a52cd849248d01bf18477ccbd07b"
+  },
+  "VSCO-2-CE/Strings/Cello Section/susvib/susvib_D2_v3_1.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello Section/susvib/susvib_D2_v3_1.wav",
+    "method": "raw",
+    "sha256": "fc946615cd6550570c8f05d61c0d59b9079bf9daba8bf25be7943487fea5a7ae"
+  },
+  "VSCO-2-CE/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_D1_v1_rr1.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_D1_v1_rr1.wav",
+    "method": "raw",
+    "sha256": "d07634bec7bb0d736375bfb0c514f3d7586d9a625c4f56f4936556e247b33812"
+  },
+  "VSCO-2-CE/Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav",
+    "method": "raw",
+    "sha256": "c0c0b157dcde094c4417b7c165d645897cde9ea6d74247bbab0c0e75355e78c3"
+  },
+  "VSCO-2-CE/Brass/F Horn/sus/MOHorn_sus_A2_v1_1.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Brass/F Horn/sus/MOHorn_sus_A2_v1_1.wav",
+    "method": "raw",
+    "sha256": "897ffa7cfdf4e0413e4c80e7fa935f28e0a0971691e112f1516c6102da61809f"
+  },
+  "VSCO-2-CE/Percussion/Timpani/Timpani1_Hit_v3_rr1_Sum.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Percussion/Timpani/Timpani1_Hit_v3_rr1_Sum.wav",
+    "method": "raw",
+    "sha256": "8b39a785901d08dee14dd89914bdf2201e16ee418965e4d903fdb8e280a14d24"
+  },
+  "VSCO-2-CE/Percussion/Timpani/Rolls/Timpani1_Roll_v3_rr1_Sum.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Percussion/Timpani/Rolls/Timpani1_Roll_v3_rr1_Sum.wav",
+    "method": "raw",
+    "sha256": "834f3fcf28a546d854cf3e331cde3d14da68788d130ca306a2ef6f975230566a"
+  },
+  "VSCO-2-CE/Strings/Viola Section/susvib/ViolaEns_susvib_A3_v1_1.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola Section/susvib/ViolaEns_susvib_A3_v1_1.wav",
+    "method": "raw",
+    "sha256": "7cea6482a8f67536e3108f01b688d54d198e5820ffcd0ac5a49652d38f6ec065"
+  },
+  "VSCO-2-CE/Strings/Viola Section/susvib/ViolaEns_susvib_F3_v1_1.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola Section/susvib/ViolaEns_susvib_F3_v1_1.wav",
+    "method": "raw",
+    "sha256": "7a37f00ecb58fcaa5c32427a5ffb30950787b40c247409a8e18cfe0880955fd8"
+  },
+  "VSCO-2-CE/Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav",
+    "method": "raw",
+    "sha256": "72817a53dfd2eb61eca94658c14e1cab6017629ca2f27bab8e394c6675bfaad7"
+  },
+  "VSCO-2-CE/Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav",
+    "method": "raw",
+    "sha256": "3fc4a9e22037643fce11e755da72c61c664893f83e637c24a7b5c2d3824ab986"
+  },
+  "VSCO-2-CE/Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav",
+    "method": "raw",
+    "sha256": "c07edd5b2119fa1da2207aba996961b50dd616f69bbcf2300ab271bc6c16239f"
+  },
+  "VSCO-2-CE/Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav",
+    "method": "raw",
+    "sha256": "5857387b40c412f756ef281c1171247664432a4e5078c98142d595d15cd92ef9"
+  },
+  "VSCO-2-CE/Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav",
+    "method": "raw",
+    "sha256": "787fb4bcfb47d5c88ee1573c8db15f32d345386301be4a8eea6a825847413ae2"
+  },
+  "VSCO-2-CE/Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav",
+    "method": "raw",
+    "sha256": "030c09a631ebbc7304fc0b47bb5c346cd646e7451d9fdc531870f2534c60d9e9"
+  },
+  "VSCO-2-CE/Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav": {
+    "mirror": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav",
+    "method": "raw",
+    "sha256": "83d4eed0c54ebfe25fe9dfb0475fb90a88a43d11777bc2afac879b8b695e494c"
+  }
+}

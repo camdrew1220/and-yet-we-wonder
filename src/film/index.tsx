@@ -1,4 +1,4 @@
 import {Composition, registerRoot} from 'remotion';
-import {FirstLight, study} from './FirstLight';
+import {PointOfLight, proof} from './Proof';
 
-registerRoot(() => <Composition id="FirstLight" component={FirstLight} {...study} defaultProps={{}} />);
+registerRoot(() => <Composition id="PointOfLight" component={PointOfLight} {...proof} defaultProps={{}} />);

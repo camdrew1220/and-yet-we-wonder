@@ -1,14 +1,14 @@
 # And Yet We Wonder
 
-An original wordless short in preproduction. The planned film runs **02:36**. **First Light** is a separate 16-second orbital camera and sound study.
+**A Point of Light** is the current 34-second photographic proof for private review. The proposed wordless film remains in preproduction at 2:36. The full film has not been assembled.
 
-[Creative direction and title choices](docs/direction.md) · [42-shot storyboard](docs/storyboard.md) · [Acquisition, rights and finishing](docs/production.md) · [Credits](public/ATTRIBUTION.txt)
+[Watch the MP4](public/media/proof.mp4) · [Treatment and score](docs/direction.md) · [47-cue storyboard](docs/storyboard.md) · [Asset credits](public/ATTRIBUTION.txt) · [Missing originals and permissions](docs/acquisition.md)
 
-![Website artwork for And Yet We Wonder](public/art/dawn.webp)
+![The Whirlpool Galaxy, NASA, ESA, S. Beckwith and the Hubble Heritage Team](public/art/whirlpool.webp)
 
 ## Run the project
 
-Use Node.js 24.2 or newer in the 24.x line, with npm. The web-ready media is included. The first Studio or render run may need to obtain a compatible browser.
+Use Node.js 24.2 or later in the 24.x line and npm.
 
 ~~~sh
 npm ci
@@ -16,31 +16,24 @@ npm test
 npm run dev
 ~~~
 
-Choose **Play preview** to watch the study with its score. Background ambience is a separate opt-in loop and stops when the player opens. Select a chapter for its camera and sound directions, or open **View storyboard** for the entire plan.
+Use **Play preview** to hear the temporary score with the picture. The optional background music stops when the player opens. Each chapter opens its camera and sound directions. The full storyboard follows the proposed short, separate from the proof.
 
 | Command | Result |
 | --- | --- |
-| `npm run studio` | Inspect the FirstLight composition in Remotion Studio. |
-| `npm run render` | Export out/first-light.mp4 with H.264 picture and AAC sound. |
-| `npm run render -- --browser-executable=/usr/bin/chromium` | Use an existing Linux Chromium installation. |
-| `npm run board` | Regenerate docs/storyboard.md after editing src/story.ts. |
-| `npm test` | Check timing, board synchronization and the hashes of the reviewed media. |
-| `npm run build` | Type-check and build the static site with bundled license notices in dist/. |
-| `npm run preview` | Serve the production build locally. |
+| `npm run build` | Type-check and build the site and license notices in dist/. |
+| `npm run preview` | Serve the static build locally. |
+| `npm run offline` | Build out/review.html with the film, fonts and credits embedded. |
+| `npm run studio` | Inspect the review master in Remotion Studio. |
+| `npm run render` | Re-encode the review frames from the Remotion composition to out/point-of-light-review.mp4. |
+| `npm run board` | Regenerate docs/storyboard.md from src/story.ts. |
+| `npm test` | Validate timing, board synchronization and web asset integrity. |
 
-## Map
+The first Studio or render session may need a compatible browser. Pass `-- --browser-executable=/usr/bin/chromium` to the render command for a local Linux installation. For a first-generation export, use [the editorial workflow](docs/production.md). The Remotion composition plays the same finished mix and picture as the site.
 
-- src/main.tsx and src/site.css contain the responsive site, chapter reader, credits and theater.
-- src/film/FirstLight.tsx holds the shared composition. src/film/index.tsx registers it only for Studio and export.
-- src/story.ts is the edit list. The website and generated storyboard use the same times.
-- public/ contains only web derivatives, notices and illustrations. docs/media.json records their hashes.
-- scripts/ contains the original plate renderer, score synthesis, board generator and verification tests. The optional plate workflow is in [production](docs/production.md).
-- .github/workflows/pages.yml publishes the static bundle on manual dispatch.
+## Review and distribution
 
-## Deployment
+The site is static and self-contained. React, TypeScript, Vite and the Remotion Player run with local assets. Relative URLs support GitHub Pages project paths. There is no viewer login, API key or runtime backend.
 
-On GitHub, put the workflow on the default branch. Under Settings → Pages select GitHub Actions, then run **Publish film site** under Actions for the reviewed revision. The workflow runs tests and uploads only dist/. Vite uses relative paths, including under /and-yet-we-wonder/. No login, server, API key or paid service is required for viewers. Hosting is subject to GitHub Pages availability and quotas. This repository does not trigger a deployment on push.
+Review the [item ledger](public/ATTRIBUTION.txt) before redistribution. The proof uses real material sourced through mirrors. Several clips are lower-resolution proxies. The shell adaptation is CC BY-SA 3.0. Confirm the scope of ShareAlike or replace the plate before public release. Hold the manual workflow at .github/workflows/pages.yml until review. It tests the selected revision and uploads only dist/ when dispatched. Nothing deploys on push.
 
-The [Remotion 4 license](https://www.remotion.dev/license) covers individuals, nonprofits, evaluation and for-profit teams of up to three employees under its free terms. Larger commercial organizations should review the company license before production. This concerns the producer. Keep the bundled notices and media credits with any distribution.
-
-The current plate uses NASA-derived imagery from scientific packages. The public ledger records the verified package terms and the remaining source-page checks. No future archive footage or orchestral recording is cleared by this prototype.
+The [Remotion license](https://www.remotion.dev/license) covers individual creators, nonprofits, evaluation and eligible small companies under its free terms. Larger commercial producers should review company licensing. Preserve the font and software notices.

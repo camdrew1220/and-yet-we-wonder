@@ -19,9 +19,16 @@ main {
 }
 .sky {
   position: absolute; inset: 0 0 4%; z-index: -1;
-  background: linear-gradient(0deg,#050609 0%,rgba(5,6,9,.88) 10%,transparent 38%),
-    linear-gradient(90deg,rgba(4,6,13,.35),transparent 60%),
-    url('/art/dawn.webp') 50% 48%/cover;
+  overflow: hidden;
+}
+@media(min-width:761px) {
+ .sky::before {
+  content: ''; position:absolute; right:0; top:49%; transform: translateY(-49%);
+  width:76%; aspect-ratio:1920 / 1490;
+  background: linear-gradient(0deg,#050609,#050609dc 9%,transparent 40%,transparent 90%,#050609 100%),
+    linear-gradient(90deg,#050609,#050609ef 9%,#050609aa 25%,transparent 54%),
+    url('/art/whirlpool.webp') center/cover;
+ }
 }
 header, nav, .utility, .ambient, .play, .overline, .section-head, .section-head button, .link, .steps, .steps button {
   display: flex; align-items: center;
@@ -111,7 +118,7 @@ summary { cursor: pointer; width: fit-content }
 .sound { color: #a9adb6; font-size: 14px; margin-top: .45em }
 .intention { font: italic 26px/1.22 var(--serif); color:#f3dbb6 }
 @media(max-width:950px) {
-  .sky { background-position: 60% center }
+  .sky::before { width:90%; top:41%; transform: translateY(-41%) }
   .intro { padding-left: 0 }
   .card span { display: block; font-size: 20px }
   .card small { display: block; margin-bottom: 6px; font-size: 11px }
@@ -127,9 +134,8 @@ summary { cursor: pointer; width: fit-content }
   .ambient[aria-pressed=false] .wave { opacity: .68 }
   .sky {
     inset: 0 0 auto; height: max(530px,77svh);
-    background: radial-gradient(ellipse 86% 29% at 17% 52%, #010208bf, transparent),
-      linear-gradient(0deg,#050609 0%,#050609e0 8%,#0005 51%,transparent 69%,#0006),
-      linear-gradient(90deg,#04050b66,transparent),url('/art/dawn.webp') 69% center/cover;
+    background: linear-gradient(0deg,#050609 0%,#050609f0 30%,#05060966 59%,#05060911 77%,#050609ab),
+      url('/art/whirlpool.webp') 24% top / auto 74% no-repeat;
   }
   .intro { padding: max(112px,19svh) 0 7svh; flex-grow: 1 }
   h1 { font-size: clamp(59px,16vw,95px); margin-top: 22px; line-height: .93 }
@@ -163,7 +169,7 @@ summary { cursor: pointer; width: fit-content }
   *, *::after { animation: none!important; transition: none!important }
 }
 @media (min-width:761px) and (max-aspect-ratio:1/1) {
-  .sky { background-position: 65% center }
+  .sky::before { top: 39%; width: 94% }
   .intro p { max-width: 26ch; text-wrap: balance }
 }
 @media(max-width:760px) {
