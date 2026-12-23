@@ -1,0 +1,35 @@
+{
+  "art/0.webp": {
+    "credit": "04   VISUAL DEVELOPMENT",
+    "sha256": "c8308515e81085e5e7a6bdcd6edc0dd08a10b5e3b39a346079b6722b628ec02f"
+  },
+  "art/1.webp": {
+    "credit": "04   VISUAL DEVELOPMENT",
+    "sha256": "f87bfc5d42fa20e4ef75049fc98a76fc7ff70fa6c2d2b226e5d1104c7251822d"
+  },
+  "art/2.webp": {
+    "credit": "04   VISUAL DEVELOPMENT",
+    "sha256": "85455d1e29274521c017ab935a4ac80093fa5f44aa077fae87fd24b58bdd8493"
+  },
+  "art/3.webp": {
+    "credit": "04   VISUAL DEVELOPMENT",
+    "sha256": "008e7958db4ad4337515a96c864c9aa6486dd5bb669ff4eda531f58c7b43eabc"
+  },
+  "art/4.webp": {
+    "credit": "04   VISUAL DEVELOPMENT",
+    "sha256": "9416c7c70b0c561a213828233214580dff657f6d0bea9f47b08f56c0440e423d"
+  },
+  "art/dawn.webp": {
+    "credit": "04   VISUAL DEVELOPMENT",
+    "sha256": "30663aede994b55104d3f64a42ba3eb1bacad2ae9b0b5b52c6f894d7c70cb61e"
+  },
+  "media/light.mp3": {
+    "credit": "03   SOUND",
+    "sha256": "e87e3d02e978392a785787a8a7091a47dc3a4e06d6f5b3dbd0bcd292d10992e0"
+  },
+  "media/orbit.mp4": {
+    "credit": "01   EARTH",
+    "additionalCredit": "02   DISTANT FIELD",
+    "sha256": "456046fdf76c9a5b680d661609e175aa89d423f40d864c328ffdab17b138c469"
+  }
+}

@@ -1,0 +1,64 @@
+AND YET WE WONDER  /  PHASE 1
+First Light • 16-second camera and score study
+
+The study is an artistic composite. The light, sphere, camera motion, scale and
+alignment of the two fields were designed for the shot. This is neither a
+recorded orbital pass nor a claim about the sky visible from that location.
+
+01   EARTH
+NASA Earth Observatory, Blue Marble Next Generation (MODIS land and ocean
+composite), via Jeffrey Whitaker / Matplotlib Basemap. Surface source for
+media/orbit.mp4 and the exported study. Projected, relit, graded and animated.
+https://earthobservatory.nasa.gov/features/BlueMarble
+https://pypi.org/project/basemap-data/2.0.0/
+File inside the wheel: mpl_toolkits/basemap_data/bmng.jpg
+SHA-256  10f5389b365d7ece89f68a73ce5653fb5692145fde181fc64596d0d87cb89bb8
+
+Distribution basis: basemap-data 2.0.0 METADATA assigns the remaining files
+(including this JPEG) to MIT, separate from GSHHG boundary data and EPSG.
+Copyright (c) 2011 Jeffrey Whitaker. See licenses/basemap.txt, included here.
+
+02   DISTANT FIELD
+Hubble eXtreme Deep Field (XDF), release 2012-37, image A.
+Credit: NASA, ESA, G. Illingworth, D. Magee, and P. Oesch (University of
+California, Santa Cruz), R. Bouwens (Leiden University), and the HUDF09 Team.
+Background in media/orbit.mp4 and the exported study. Cropped and attenuated.
+https://hubblesite.org/newscenter/archive/releases/2012/37/image/a/
+https://pypi.org/project/scikit-image/0.24.0/
+File inside the wheel: skimage/data/hubble_deep_field.jpg
+SHA-256  3a19c5dd8a927a9334bb1229a6d63711b1c0c767fb27e2286e7c84a3e2c2f5f4
+
+Distribution basis: scikit-image 0.24.0, skimage/data/_fetchers.py,
+hubble_deep_field() identifies the release and explicitly states that the
+image "may be freely used in the public domain". Preserve the partner credit.
+The package documentation was inspected. The originating NASA and Hubble
+web pages were not independently checked in this environment. Reconfirm the
+release credit and partner terms before final film distribution.
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+03   SOUND
+First Light, composed and synthesized for this project using scripts/score.py.
+The stereo mix in media/light.mp3 is used under the study and as optional
+website ambience. Original notes, additive synthesis, filtered noise and a
+generated stereo impulse response. No samples, recorded performances, third-
+party compositions, borrowed masters or commercial patches. The project
+includes playback, synchronization, export and hosting of this original cue.
+No rights in any future orchestral recording are represented here.
+
+04   VISUAL DEVELOPMENT
+art/dawn.webp and art/0.webp through art/4.webp are original AI-generated
+concept illustrations made for this project using OpenAI ImageGen. They are
+website imagery, separate from the study. No real person is identified.
+mark.svg is an original vector mark. No NASA logo or endorsement is implied.
+
+05   TYPE AND SOFTWARE
+Cormorant Garamond, Copyright 2015 The Cormorant Project Authors.
+Manrope, Copyright 2019 The Manrope Project Authors.
+Both served locally via Fontsource, SIL Open Font License 1.1. See
+licenses/cormorant-garamond.txt and licenses/manrope.txt.
+React, Remotion and the player are bundled in the web build. See
+licenses/bundle.md in the built site for bundled software notices.
+Remotion authoring is subject to https://www.remotion.dev/license.
+
+Preserve this file and the relevant license notices with a redistributed copy
+of the study. Planned shots in the storyboard do not confer asset rights.

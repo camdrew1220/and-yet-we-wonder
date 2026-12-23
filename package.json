@@ -1,0 +1,36 @@
+{
+  "name": "and-yet-we-wonder",
+  "version": "1.0.0",
+  "description": "An original short film in five movements. Phase 1 / First Light.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "studio": "remotion studio src/film/index.tsx",
+    "render": "remotion render src/film/index.tsx FirstLight out/first-light.mp4 --codec=h264 --concurrency=2",
+    "test": "node --experimental-strip-types --test scripts/check.test.mjs",
+    "board": "node --experimental-strip-types scripts/board.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/camdrew1220/and-yet-we-wonder.git"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "5.3.1",
+    "@fontsource/manrope": "5.3.2",
+    "@remotion/player": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.551",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.5"
+  }
+}
