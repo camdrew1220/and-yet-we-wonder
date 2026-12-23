@@ -9,7 +9,7 @@ export function storyboard() {
     return [
       '## ' + (i+1) + ' · ' + title + ' · ' + clock(shots[0][0]) + '–' + clock(outPoint(i)),
       '',
-      '![' + title + ' concept frame](../public/art/' + i + '.webp)',
+      '![' + title + ' reference frame](../public/art/' + i + '.webp)',
       '', '*' + intention + '*', '',
       '| Time | Picture and transition | Music and sound |',
       '| --- | --- | --- |', ...rows, '',
@@ -19,7 +19,7 @@ export function storyboard() {
     '# And Yet We Wonder', '',
     'Working storyboard · ' + clock(runtime) + ' · 24 fps · 2.39:1 · No dialogue',
     '',
-    'The five frames are AI-generated concept art. All shots below are planned. First Light is a separate camera and sound test. Times run from first black to the next cut. A half second (.5) is 12 frames.',
+    'The five frames come from A Point of Light, a separate 34-second photographic proof. The shots below are plans for the full film. Times run from first black to the next cut. A half second (.5) is 12 frames.',
     '',
     ...blocks,
     '[Direction and score](direction.md) · [Acquisition and finishing](production.md)', '',

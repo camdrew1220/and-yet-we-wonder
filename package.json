@@ -1,15 +1,16 @@
 {
   "name": "and-yet-we-wonder",
   "version": "1.0.0",
-  "description": "An original short film in five movements. Phase 1 / First Light.",
+  "description": "And Yet We Wonder — a photographic proof and a five-chapter treatment.",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "studio": "remotion studio src/film/index.tsx",
-    "render": "remotion render src/film/index.tsx FirstLight out/first-light.mp4 --codec=h264 --concurrency=2",
+    "render": "remotion render src/film/index.tsx PointOfLight out/point-of-light-review.mp4 --codec=h264 --concurrency=2",
     "test": "node --experimental-strip-types --test scripts/check.test.mjs",
-    "board": "node --experimental-strip-types scripts/board.mjs"
+    "board": "node --experimental-strip-types scripts/board.mjs",
+    "offline": "npm run build && node scripts/standalone.mjs"
   },
   "repository": {
     "type": "git",

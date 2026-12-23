@@ -1,64 +1,152 @@
-AND YET WE WONDER  /  PHASE 1
-First Light • 16-second camera and score study
+AND YET WE WONDER     /     A Point of Light
+Photographic proof for review • 34 s • 24 fps • 2580 × 1080 • stereo
+Keep this notice with the MP4. Photography and music credits follow.
 
-The study is an artistic composite. The light, sphere, camera motion, scale and
-alignment of the two fields were designed for the shot. This is neither a
-recorded orbital pass nor a claim about the sky visible from that location.
+HOW TO READ THIS LEDGER
+Each dimension is the copy used in the edit. Larger catalog dimensions refer
+to the source reported by its distributor, not the master obtained here.
+All shots are reframed and graded. All motion uses actual consecutive frames,
+one frame per 24 fps edit frame. No generated transition frames, synthetic
+stars, rendered planet, reconstructed biology or source audio were used.
 
-01   EARTH
-NASA Earth Observatory, Blue Marble Next Generation (MODIS land and ocean
-composite), via Jeffrey Whitaker / Matplotlib Basemap. Surface source for
-media/orbit.mp4 and the exported study. Projected, relit, graded and animated.
-https://earthobservatory.nasa.gov/features/BlueMarble
-https://pypi.org/project/basemap-data/2.0.0/
-File inside the wheel: mpl_toolkits/basemap_data/bmng.jpg
-SHA-256  10f5389b365d7ece89f68a73ce5653fb5692145fde181fc64596d0d87cb89bb8
+Source sites were inaccessible from the editing network. Observations and
+recordings were obtained through publicly accessible GitHub copies, with
+separate media credit records, file metadata and visual checks. Source links
+below identify the originating material. docs/sources.json in the project
+lists the exact mirrors, revisions and SHA-256 checksums. These are recorded
+reuse terms, not independent clearance from each original host. Check original
+terms and credits before public release. No provider endorses this project.
 
-Distribution basis: basemap-data 2.0.0 METADATA assigns the remaining files
-(including this JPEG) to MIT, separate from GSHHG boundary data and EPSG.
-Copyright (c) 2011 Jeffrey Whitaker. See licenses/basemap.txt, included here.
+LICENSE KEY
+PD-US   US government work or provider-declared public domain. Credit retained.
+        NASA usage https://www.nasa.gov/nasa-brand-center/images-and-media/
+        NOAA usage https://oceanexplorer.noaa.gov/faqs/
+PXL     Pexels License https://www.pexels.com/license/
+        Editing and incorporation into a film allowed, credit voluntary.
+        No unaltered sales, stock redistribution or implied endorsement.
+BY4     https://creativecommons.org/licenses/by/4.0/
+BY2     https://creativecommons.org/licenses/by/2.0/
+SA3     https://creativecommons.org/licenses/by-sa/3.0/
+        For all BY and SA material preserve names, source, license and changes.
+        SA also requires equivalent licensing of adaptations.
+CC0     https://creativecommons.org/publicdomain/zero/1.0/
 
-02   DISTANT FIELD
-Hubble eXtreme Deep Field (XDF), release 2012-37, image A.
-Credit: NASA, ESA, G. Illingworth, D. Magee, and P. Oesch (University of
-California, Santa Cruz), R. Bouwens (Leiden University), and the HUDF09 Team.
-Background in media/orbit.mp4 and the exported study. Cropped and attenuated.
-https://hubblesite.org/newscenter/archive/releases/2012/37/image/a/
-https://pypi.org/project/scikit-image/0.24.0/
-File inside the wheel: skimage/data/hubble_deep_field.jpg
-SHA-256  3a19c5dd8a927a9334bb1229a6d63711b1c0c767fb27e2286e7c84a3e2c2f5f4
+PICTURE • TIMES IN SECONDS
 
-Distribution basis: scikit-image 0.24.0, skimage/data/_fetchers.py,
-hubble_deep_field() identifies the release and explicitly states that the
-image "may be freely used in the public domain". Preserve the partner credit.
-The package documentation was inspected. The originating NASA and Hubble
-web pages were not independently checked in this environment. Reconfirm the
-release credit and partner terms before final film distribution.
-https://www.nasa.gov/nasa-brand-center/images-and-media/
+00–02 and 32.5–34    Point / apollo.jpg • 1920 × 1920
+29.5–32.5            Earthrise / 00-earthrise.jpg • 1920 × 1080
+Real photography • PD-US • William Anders / NASA, Apollo 8, AS08-14-2383,
+24 December 1968. Two crops of one exposure. At either end only the Earth
+is reduced to eight pixels on black. This editorial scale change is not a
+second spacecraft observation. The full view is reframed with a slight pullback.
+https://images.nasa.gov/details/as08-14-2383
+Evidence: luizmb/Vitral Wallpapers/CREDITS.md and
+sumdahl/omarchy-deep-field-theme README.md.
 
-03   SOUND
-First Light, composed and synthesized for this project using scripts/score.py.
-The stereo mix in media/light.mp3 is used under the study and as optional
-website ambience. Original notes, additive synthesis, filtered noise and a
-generated stereo impulse response. No samples, recorded performances, third-
-party compositions, borrowed masters or commercial patches. The project
-includes playback, synchronization, export and hosting of this original cue.
-No rights in any future orchestral recording are represented here.
+02–06    Milky Way over mountains / clip-01.mp4 • 1280 × 720 • 24 fps
+Real time-lapse • PXL • Erhan Dayi (@moments). Frames 22–117.
+Catalog 2560 × 1440. Opened exposure from near-black.
+https://www.pexels.com/video/stunning-milky-way-timelapse-over-mountains-39220755/
 
-04   VISUAL DEVELOPMENT
-art/dawn.webp and art/0.webp through art/4.webp are original AI-generated
-concept illustrations made for this project using OpenAI ImageGen. They are
-website imagery, separate from the study. No real person is identified.
-mark.svg is an original vector mark. No NASA logo or endorsement is implied.
+06–10    Solar Dynamics Observatory / sun.mp4 • 1024 × 1024 • 20 fps
+Observed extreme ultraviolet time-lapse • NASA SDO / AIA 171 Å. Courtesy of
+NASA/SDO and the AIA, EVE, and HMI science teams. Frames 291–386, 25 October
+2022, approximately 00:36–16:26 UTC. Verified date and channel in the footage.
+Regraded mapped EUV intensities in muted amber, faded the square field boundary
+outside the limb and omitted the timestamp. No added bloom. PD-US NASA media
+basis, subject to the mission data policy. Verify the exact quicklook release
+and institutional terms before publishing. Mirror README identifies SDO only.
+https://sdo.gsfc.nasa.gov/data/dailymov.php
+https://sdo.gsfc.nasa.gov/data/rules.php
 
-05   TYPE AND SOFTWARE
-Cormorant Garamond, Copyright 2015 The Cormorant Project Authors.
-Manrope, Copyright 2019 The Manrope Project Authors.
-Both served locally via Fontsource, SIL Open Font License 1.1. See
-licenses/cormorant-garamond.txt and licenses/manrope.txt.
-React, Remotion and the player are bundled in the web build. See
-licenses/bundle.md in the built site for bundled software notices.
-Remotion authoring is subject to https://www.remotion.dev/license.
+10–12    Snow peaks / clip-03.mp4 • 1280 × 720 • 30 fps
+Real footage • PXL • Marek Piwnicki. Frames 88–135. Catalog 2560 × 1440.
+https://www.pexels.com/video/dramatic-sunrise-over-snowy-swiss-peaks-39264188/
 
-Preserve this file and the relevant license notices with a redistributed copy
-of the study. Planned shots in the storyboard do not confer asset rights.
+12–14    Autumn forest / clip-04.mp4 • 1280 × 720 • 30 fps
+Real aerial footage • PXL • Julien Goettelmann. Frames 27–74. Catalog 1920 × 1080.
+https://www.pexels.com/video/aerial-view-of-misty-forest-in-autumn-29792712/
+Evidence for clips 01, 03, 04: nodemode-dev/formcut demo/CREDITS.md, including
+item-level terms and original dimensions. Extracted video content only.
+
+14–16 and 25.5–26    Breaking waves / golden-hour-surf.mp4 • 1280 × 720 • 24 fps
+Real slow-motion footage • PXL • Mario Krimer. Frames 13–60 and 170–181.
+Catalog 1920 × 1080. Two framings of the original sunset. Item-level credit
+and license from nodemode-dev/formportal demo/CREDITS.md.
+https://www.pexels.com/video/a-slow-motion-of-waves-crashing-on-shore-during-sunset-15065909/
+
+16–20 and 26–26.5    Crossota / jelly.mp4 • 1920 × 1080 • 30000/1001 fps
+Real remotely operated vehicle footage • PD-US • NOAA Ocean Exploration,
+2016 Deepwater Exploration of the Marianas. Enigma Seamount, 24 April 2016,
+approximately 3,700 m depth. Side and overhead views from frames 395–490
+and 51–62 of a deinterlaced excerpt. Avoids the intermediary loop transition.
+Evidence: jeremykenedy/jellyfish-drift-v2 assets/NOTICE.txt.
+https://oceanexplorer.noaa.gov/multimedia/video-playlist-best-jellyfish/
+https://oceanexplorer.noaa.gov/wp-content/uploads/2018/07/0424-jelly-1920x1080-2.mp4
+
+20–22    Whirlpool Galaxy / m51.jpg • 2048 × 2048
+Observed astronomical composite • BY4 • NASA, ESA, S. Beckwith (STScI)
+and The Hubble Heritage Team (STScI/AURA). Rotated 180 degrees and tracked
+toward the nucleus. Intermediary color balance differs from the release.
+https://esahubble.org/images/heic0506a/
+
+22–23.5    Shell / nautilus.webp • 1280 × 800
+Real photography • SA3 • Chris 73 / Wikimedia Commons.
+NautilusCutawayLogarithmicSpiral, via ErdemYy/ufuk docs/ASSET_LICENSES.md.
+Cropped, toned and reframed. This adapted shell shot remains CC BY-SA 3.0.
+Before distributing the edited film, confirm the scope of ShareAlike across
+the edit or replace this shot with original or separately licensed photography.
+https://commons.wikimedia.org/wiki/File:NautilusCutawayLogarithmicSpiral.jpg
+
+23.5–24.5    Crab Nebula / crab_clean.jpg • 1440 × 1440
+Observed astronomical composite • BY4 • NASA, ESA and Allison Loll/Jeff
+Hester (Arizona State University). Acknowledgement: Davide De Martin
+(ESA/Hubble). Crop of the observed filaments of a supernova remnant.
+The mirror also lists PIA03606. Matched the field to the Hubble release below.
+https://esahubble.org/images/heic0515a/
+
+24.5–25.5    Rat primary cortical neuron culture / cortex.jpg • 2752 × 2208
+Real fluorescence microscopy • BY2 • ZEISS Microscopy, image 30614937102.
+Deconvolved z-stack overlay, cropped, with attenuated channel colors.
+Source confirmed by celiasmith/syde556-f24 lecture 02 and license recorded
+in sidd-bme/loci-app docs/media/launch-credits.md.
+https://commons.wikimedia.org/wiki/File:Rat_primary_cortical_neuron_culture,_deconvolved_z-stack_overlay_(30614937102).jpg
+
+26.5–27.5    Helix Nebula / helix.jpg • 1280 × 1185
+Observed astronomical composite • BY4 • ESO, Wide Field Imager, MPG/ESO
+2.2 m telescope, La Silla. Cropped around the central opening. Source URL
+and credit present in the photograph’s embedded XMP/IPTC fields.
+https://www.eso.org/public/images/eso0907a/
+https://www.eso.org/public/copyright/
+For the three observatory composites, release IDs and credit lines were
+cross-checked against Sara-Managed-Projects/space-radar CREDITS.md and its
+reference images. Astronomical channels are mapped, not naked-eye color.
+
+27.5–28.5    Iris Macro, Eye close-up / iris_clean.jpg • 1600 × 865
+Real macro photography • BY2 • Matt Ming, Beijing. Flickr 11622304153.
+Reframed around the pupil. Attribution checked against the image record in
+Varun00752/Eyecare-project-2 static/img/credits.json and the credit sheet
+accompanying the copy in gnipbao/moodreel. No personal endorsement implied.
+https://commons.wikimedia.org/wiki/File:Iris_Macro,_Eye_close-up_(11622304153).jpg
+
+28.5–29.5    Black. The soundtrack stays silent through the last frame.
+
+SCORE
+A Point of Light • original temporary composition and arrangement for this
+proof. 48 kHz stereo. Rendered with acoustic samples, generated air and a
+synthetic room response. No licensed song or commercial recording was used.
+VSCO 2 Community Edition, Versilian Studios • CC0. Recorded by Sam Gossner
+and Simon Dalzell. Sample cutting by Elan Hickler / Soundemote. Harp, cello,
+bass, horn, viola, violin, flute and timpani. 44.1 kHz WAV samples, edited,
+repitched, layered and mixed. Exact files in scripts/instruments.txt.
+https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE
+
+WEBSITE
+media/proof.mp4 is the complete proof. media/ambience.mp3 is an optional
+20-second excerpt of the same score with a separate fade. art/whirlpool.webp
+is the M51 image above. art/0 through 4 are crops of the Milky Way, Sun,
+Crossota, iris and Earthrise respectively. mark.svg is original.
+Cormorant Garamond and Manrope are locally hosted under SIL OFL 1.1.
+See licenses/cormorant-garamond.txt and licenses/manrope.txt. Bundled
+dependency notices are in licenses/bundle.md in the static build.
+Remotion authoring terms: https://www.remotion.dev/license.

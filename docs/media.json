@@ -1,35 +1,34 @@
 {
   "art/0.webp": {
-    "credit": "04   VISUAL DEVELOPMENT",
-    "sha256": "c8308515e81085e5e7a6bdcd6edc0dd08a10b5e3b39a346079b6722b628ec02f"
+    "credit": "Milky Way",
+    "sha256": "4c6f04a75ec2ee3bcc83dfa8e41c7b77d81cc5a20d22bc046ec6ee0612e77c4e"
   },
   "art/1.webp": {
-    "credit": "04   VISUAL DEVELOPMENT",
-    "sha256": "f87bfc5d42fa20e4ef75049fc98a76fc7ff70fa6c2d2b226e5d1104c7251822d"
+    "credit": "Solar Dynamics Observatory",
+    "sha256": "96327fc4d9593431b7c51eba56ef4b764d5b0d9844b187ea191b2d30cc798cd5"
   },
   "art/2.webp": {
-    "credit": "04   VISUAL DEVELOPMENT",
-    "sha256": "85455d1e29274521c017ab935a4ac80093fa5f44aa077fae87fd24b58bdd8493"
+    "credit": "Crossota",
+    "sha256": "4979d19f090ca71ab2e36f3afd9023a8b9cd3469c13a8a79165c9201bb94f8ca"
   },
   "art/3.webp": {
-    "credit": "04   VISUAL DEVELOPMENT",
-    "sha256": "008e7958db4ad4337515a96c864c9aa6486dd5bb669ff4eda531f58c7b43eabc"
+    "credit": "Matt Ming",
+    "sha256": "02e8717abb4dcdf0aafbeade03fc20104dfa6688063d32876d51ad3d2ec7feeb"
   },
   "art/4.webp": {
-    "credit": "04   VISUAL DEVELOPMENT",
-    "sha256": "9416c7c70b0c561a213828233214580dff657f6d0bea9f47b08f56c0440e423d"
+    "credit": "Earthrise",
+    "sha256": "f4328e8183a27d498dcca693638b38effd9b1202f7c8d8913fc3c6fee37ff07e"
   },
-  "art/dawn.webp": {
-    "credit": "04   VISUAL DEVELOPMENT",
-    "sha256": "30663aede994b55104d3f64a42ba3eb1bacad2ae9b0b5b52c6f894d7c70cb61e"
+  "art/whirlpool.webp": {
+    "credit": "Whirlpool Galaxy",
+    "sha256": "152c7452862fc1bcb9c122fa6b22136416504290b6af80d5d50e8a6547dd30e3"
   },
-  "media/light.mp3": {
-    "credit": "03   SOUND",
-    "sha256": "e87e3d02e978392a785787a8a7091a47dc3a4e06d6f5b3dbd0bcd292d10992e0"
+  "media/ambience.mp3": {
+    "credit": "VSCO",
+    "sha256": "433dd8de35f5c4087c3eabf6e4edfff53528c320cdab7468e62bd885874784ad"
   },
-  "media/orbit.mp4": {
-    "credit": "01   EARTH",
-    "additionalCredit": "02   DISTANT FIELD",
-    "sha256": "456046fdf76c9a5b680d661609e175aa89d423f40d864c328ffdab17b138c469"
+  "media/proof.mp4": {
+    "credit": "A Point of Light",
+    "sha256": "a8b2cc9c14cf8d2192da8669cca674c010ff1b919cfcd321511314e1905d59f8"
   }
 }

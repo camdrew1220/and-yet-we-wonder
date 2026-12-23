@@ -11,8 +11,8 @@ test('timings stay on the 24 fps grid and the climax lands on the beat', () => {
   frames.forEach((f, i) => {
     assert.ok(Number.isInteger(f) && f < (frames[i+1] ?? runtime * 24));
   });
-  assert.deepEqual(frames.filter(f => f >= 3072 && f <= 3168),
-    Array.from({length: 9}, (_, i) => 3072 + i * 12));
+  assert.deepEqual(frames.filter(f => f >= 3048 && f <= 3168),
+    Array.from({length: 11}, (_, i) => 3048 + i * 12));
   assert.equal(clock(outPoint(4)), '02:36');
 });
 
